@@ -123,6 +123,30 @@ Developed as a Cybersecurity and Digital Forensics project.
 This project is developed for educational, research, and defensive cybersecurity purposes.
 ## Application Screenshots
 
+
+flowchart TD
+    A["Windows EVTX Log Upload"] --> B["EVTX Parser"]
+    B --> C["Event Normalization"]
+    C --> D["Analysis Engine"]
+
+    D --> E["Rule-Based Detection"]
+    D --> F["Behavioral Detection"]
+    D --> G["Anomaly Detection"]
+
+    E --> H["Event Correlation"]
+    F --> H
+    G --> H
+
+    H --> I["Timeline & Attack Sequence"]
+    I --> J["MITRE ATT&CK Mapping"]
+    J --> K["Risk Assessment"]
+
+    K --> L["Streamlit DFIR Dashboard"]
+    K --> M["PDF Forensic Report"]
+
+    N["Evidence Management & SHA-256 Integrity"] --> D
+
+
 ### 1. Dashboard
 ![Dashboard](screenshots/dashboard.jpeg)
 

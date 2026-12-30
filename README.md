@@ -121,3 +121,36 @@ Developed as a Cybersecurity and Digital Forensics project.
 ## Disclaimer
 
 This project is developed for educational, research, and defensive cybersecurity purposes.
+## Application Screenshots
+
+### 1. Dashboard
+![Dashboard](screenshots/dashboard.jpeg)
+
+### 2. Case Management
+![Case Management](screenshots/Case%20Management.jpeg)
+
+### 3. Evidence Management
+![Evidence Management](screenshots/Evidence%20Management.jpeg)
+
+### 4. Event Explorer
+![Event Explorer - View 1](screenshots/event%20explorer.jpeg)
+
+![Event Explorer - View 2](screenshots/event%20explorer%20(2).jpeg)
+
+### 5. Security Findings
+![Security Findings - View 1](screenshots/security%20finding.jpeg)
+
+![Security Findings - View 2](screenshots/security%20finding%20(2).jpeg)
+
+### 6. Timeline Analysis
+![Timeline Analysis - View 1](screenshots/timeline%20analysis.jpeg)
+
+![Timeline Analysis - View 2](screenshots/timeline%20analysis%20(2).jpeg)
+
+### 7. Digital Forensic Investigation
+![Investigation - View 1](screenshots/investigation.jpeg)
+
+![Investigation - View 2](screenshots/investigation%20(2).jpeg)
+
+### 8. Forensic Report
+![Forensic Report](screenshots/forensic%20report.jpeg)
